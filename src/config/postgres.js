@@ -66,9 +66,6 @@ export function resolveSslConfig() {
         return { rejectUnauthorized: false };
     }
 
-    if (process.env.NODE_ENV === 'production') {
-        return { rejectUnauthorized: false };
-    }
 
     return false;
 }
